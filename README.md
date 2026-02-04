@@ -7,8 +7,12 @@ This is a **responsive static website** built using **HTML5** and **CSS3**.
 The project focuses on clean structure, basic styling, and responsive layout principles.
 
 ---
+<img width="1092" height="737" alt="image" src="https://github.com/user-attachments/assets/0e68f4da-b521-432e-817c-f364bb362797" />
+<img width="1093" height="741" alt="Screenshot 2026-02-04 114518" src="https://github.com/user-attachments/assets/be8850eb-f793-480c-897b-802b9e7a5567" />
+<img width="1091" height="737" alt="Screenshot 2026-02-04 114545" src="https://github.com/user-attachments/assets/0c1fc169-d9d1-4190-894e-d48fe180d088" />
 
-<img width="1871" height="910" alt="image" src="https://github.com/user-attachments/assets/d531196c-ba5b-429b-b495-74caa6677d9f" />
+
+
 
 
 ## 🚀 Features
