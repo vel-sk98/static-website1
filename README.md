@@ -8,6 +8,9 @@ The project focuses on clean structure, basic styling, and responsive layout pri
 
 ---
 
+<img width="1871" height="910" alt="image" src="https://github.com/user-attachments/assets/d531196c-ba5b-429b-b495-74caa6677d9f" />
+
+
 ## 🚀 Features
 
 - Responsive design (mobile, tablet, desktop)
